@@ -1,0 +1,9 @@
+{
+  "name": "Wellnest — Your health, in one place",
+  "short_name": "Wellnest",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F7F9F8",
+  "theme_color": "#2B806D",
+  "description": "A privacy-conscious demo health companion."
+}

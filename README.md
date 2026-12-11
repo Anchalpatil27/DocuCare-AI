@@ -2,6 +2,8 @@
 
 Wellnest is a responsive Next.js prototype for a patient-facing health companion. It brings health organization, document previews, appointment reminders, and an assistant-style conversation into one dashboard.
 
+The Flutter Web app is in [flutter_app/](./flutter_app/). See its [README](./flutter_app/README.md) for setup and run instructions. The Next.js app remains here as a reference.
+
 ## Run locally
 
 Requirements: Node.js 20.9 or newer.
